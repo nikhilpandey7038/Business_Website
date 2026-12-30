@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Juniper Mill Bakehouse</title>
+  <meta name="description" content="Browse photographs of sourdough breads, flaky croissants, custom cakes, weekend baking workshops, and the cozy cafe space at Juniper Mill Bakehouse.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238c3419'/%3E%3Cpath d='M16 25V9M16 14c-3.5-0.4-5.5-2.6-5.5-5.5 3.2 0.2 5.2 2 5.5 5.5zm0 0c3.5-0.4 5.5-2.6 5.5-5.5-3.2 0.2-5.2 2-5.5 5.5zm0 6c-3.5-0.4-5.5-2.6-5.5-5.5 3.2 0.2 5.2 2 5.5 5.5zm0 0c3.5-0.4 5.5-2.6 5.5-5.5-3.2 0.2-5.2 2-5.5 5.5z' stroke='%23fbf7f0' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.replace("no-js","js");</script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2.2" fill="#f4e2d8"/>
+          <path d="M20 31V10M20 16c-4.5-.5-7-3.4-7-7 4 .3 6.5 2.6 7 7Zm0 0c4.5-.5 7-3.4 7-7-4 .3-6.5 2.6-7 7Zm0 8c-4.5-.5-7-3.4-7-7 4 .3 6.5 2.6 7 7Zm0 0c4.5-.5 7-3.4 7-7-4 .3-6.5 2.6-7 7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Juniper Mill</span>
+          <span class="brand-sub">Bakehouse</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Gallery</li>
+          </ol>
+        </nav>
+        <span class="eyebrow">Inside the Bakehouse</span>
+        <h1 id="page-title">Bakehouse Gallery</h1>
+        <p class="lead">Filter by category or select any photograph to inspect a larger view. Use Arrow keys to browse and Escape to close the viewer.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="gallery-controls-heading">
+      <div class="container">
+        <h2 id="gallery-controls-heading" class="sr-only">Filter bakehouse photographs</h2>
+
+        <div class="filter-bar" role="group" aria-label="Gallery category filter">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All Photos (8)</button>
+          <button class="filter-btn" type="button" data-filter="breads" aria-pressed="false">Breads</button>
+          <button class="filter-btn" type="button" data-filter="pastries" aria-pressed="false">Pastries &amp; Cakes</button>
+          <button class="filter-btn" type="button" data-filter="bakehouse" aria-pressed="false">Space &amp; Workshops</button>
+        </div>
+
+        <p id="gallery-status" class="gallery-status" role="status" aria-live="polite">Showing 8 photographs in all categories.</p>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item" data-category="breads">
+            <button class="gallery-trigger" type="button" data-title="Morning Hearth Bake" data-description="Freshly baked country sourdough boules and golden rolls cooling on parchment shortly after opening.">
+              <img src="assets/images/hero-bakery.webp" width="960" height="600" loading="eager" fetchpriority="high" alt="Freshly baked crusty sourdough boules and rustic bread rolls resting on parchment paper">
+            </button>
+            <figcaption class="gallery-caption">
+              <h3>Morning Hearth Bake</h3>
+              <p>Freshly baked loaves and golden rolls ready for the first neighborhood rush.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="breads">
+            <button class="gallery-trigger" type="button" data-title="Slicing Country Sourdough" data-description="Naturally leavened for 36 hours using stone-milled whole grain and wild rye culture.">
+              <img src="assets/images/sourdough-loaves.webp" width="800" height="600" loading="lazy" alt="Baker's hands slicing a crusty round sourdough loaf on a wooden cutting board">
+            </button>
+            <figcaption class="gallery-caption">
+              <h3>Slicing Country Sourdough</h3>
+              <p>Our signature weekend boule sliced warm for the tasting counter.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="pastries">
+            <button class="gallery-trigger" type="button" data-title="Laminated Butter Croissants" data-description="Folded over three days with cultured butter for crisp, flaky layers.">
+              <img src="assets/images/pastries-display.webp" width="800" height="600" loading="lazy" alt="Three golden laminated butter croissants arranged on a vintage metal serving tray">
+            </button>
+            <figcaption class="gallery-caption">
+              <h3>Laminated Butter Croissants</h3>
+              <p>Crisp golden layers straight from the morning convection oven.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="breads">
+            <button class="gallery-trigger" type="button" data-title="Rosemary &amp; Tomato Focaccia" data-description="Dimpled sourdough sheet bread topped with fresh rosemary sprigs, cherry tomatoes, and olive oil.">
+              <img src="assets/images/focaccia-herbs.webp" width="800" height="600" loading="lazy" alt="Golden dimpled focaccia bread topped with rosemary sprigs and roasted cherry tomatoes">
+            </button>
+            <figcaption class="gallery-caption">
+              <h3>Rosemary &amp; Tomato Focaccia</h3>
+              <p>Mid-morning savory bake ideal for lunch sandwiches or sharing.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="pastries">
+            <button class="gallery-trigger" type="button" data-title="Two-Tier Celebration Cake" data-description="Custom dark chocolate celebration cake finished with gold brush accents and fresh botanical florals.">
+              <img src="assets/images/custom-cake.webp" width="800" height="600" loading="lazy" alt="Two-tier dark celebration cake decorated with hand-painted gold accents and blush roses on a wooden pedestal">
+            </button>
+            <figcaption class="gallery-caption">
+              <h3>Two-Tier Celebration Cake</h3>
+              <p>Made-to-order frosted layer cakes with printed allergen cards.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="bakehouse">
+            <button class="gallery-trigger" type="button" data-title="Café Seating Area" data-description="Wide step-free wooden tables and sage green chairs beside our sunlit white brick wall.">
+              <img src="assets/images/cafe-interior.webp" width="800" height="600" loading="lazy" alt="Cozy cafe seating area with wooden tables, sage green chairs, and a white brick wall">
+            </button>
+            <figcaption class="gallery-caption">
+              <h3>Café Seating Area</h3>
+              <p>Calm, step-free dining room filled with morning light.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="bakehouse">
+            <button class="gallery-trigger" type="button" data-title="Fresh from the Morning Counter" data-description="Warm viennoiserie plated to order on handmade speckled stoneware.">
+              <img src="assets/images/bakers-team.webp" width="800" height="600" loading="lazy" alt="Baker in a warm ochre apron holding a freshly baked croissant on a speckled stoneware plate">
+            </button>
+            <figcaption class="gallery-caption">
+              <h3>Fresh from the Morning Counter</h3>
+              <p>Warm pastries served directly from our pastry window.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="bakehouse">
+            <button class="gallery-trigger" type="button" data-title="Weekend Shaping Workshop" data-description="Small-group Saturday sessions teach dough fermentation, gentle shaping, and home oven baking.">
+              <img src="assets/images/baking-workshop.webp" width="800" height="600" loading="lazy" alt="Baker's flour-dusted hands pressing and shaping bread dough on a stone workbench">
+            </button>
+            <figcaption class="gallery-caption">
+              <h3>Weekend Shaping Workshop</h3>
+              <p>Learn dough tension and shaping techniques in small groups.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="hero-caption" style="margin-top: 2rem;">Free stock photography sourced from Pexels for educational demonstration. Full image source links are documented in <code>README.md</code> and <code>audit/image_attributions.json</code>.</p>
+      </div>
+    </section>
+
+    <dialog id="gallery-lightbox" class="lightbox" aria-labelledby="lightbox-title" aria-describedby="lightbox-description">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title" class="lightbox-title">Bakehouse Photograph</h2>
+        <button id="lightbox-close" class="btn btn-secondary" type="button">Close</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-image" src="assets/images/hero-bakery.webp" width="800" height="600" alt="">
+        <p id="lightbox-description"></p>
+      </div>
+      <div class="lightbox-controls">
+        <button id="lightbox-prev" class="btn btn-secondary" type="button">Previous photo</button>
+        <span id="lightbox-counter" aria-live="polite" style="font-weight: 700;">Image 1 of 8</span>
+        <button id="lightbox-next" class="btn btn-secondary" type="button">Next photo</button>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
+              <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M20 31V10M20 16c-4.5-.5-7-3.4-7-7 4 .3 6.5 2.6 7 7Zm0 0c4.5-.5 7-3.4 7-7-4 .3-6.5 2.6-7 7Zm0 8c-4.5-.5-7-3.4-7-7 4 .3 6.5 2.6 7 7Zm0 0c4.5-.5 7-3.4 7-7-4 .3-6.5 2.6-7 7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Juniper Mill Bakehouse</span>
+          </div>
+          <p>Fictional neighborhood bakery created as an accessible multi-page web development demonstration (Project 10).</p>
+        </div>
+
+        <nav aria-label="Footer">
+          <h2>Pages</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2>Hours</h2>
+          <p>
+            Tue – Fri: 7:00 AM – 6:30 PM<br>
+            Saturday: 7:30 AM – 5:00 PM<br>
+            Sunday: 8:00 AM – 3:00 PM<br>
+            Monday: Closed
+          </p>
+        </div>
+
+        <div>
+          <h2>Visit Us</h2>
+          <address>
+            24 Willowbrook Lane<br>
+            Cedar Market District, Meadowfield 400099<br>
+            Phone: <a class="footer-inline-link" href="tel:+919769756759">+91 976-975-6759</a><br>
+            Email: <a class="footer-inline-link" href="mailto:junipermill@shop.com">junipermill@shop.com</a>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Juniper Mill Bakehouse (Fictional Demo Business).</p>
+        <p><a class="footer-inline-link" href="about.html#accessibility">Accessibility Commitment</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

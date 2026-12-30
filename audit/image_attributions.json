@@ -1,0 +1,66 @@
+[
+  {
+    "file": "assets/images/hero-bakery.webp",
+    "pexels_id": "8633662",
+    "source_url": "https://www.pexels.com/photo/8633662/",
+    "dimensions": "960x600",
+    "size_kb": 74.0,
+    "description": "Rustic artisan sourdough boules and rolls on parchment"
+  },
+  {
+    "file": "assets/images/sourdough-loaves.webp",
+    "pexels_id": "7175453",
+    "source_url": "https://www.pexels.com/photo/7175453/",
+    "dimensions": "800x600",
+    "size_kb": 22.2,
+    "description": "Hands slicing crusty sourdough loaf on wooden board"
+  },
+  {
+    "file": "assets/images/pastries-display.webp",
+    "pexels_id": "11675765",
+    "source_url": "https://www.pexels.com/photo/11675765/",
+    "dimensions": "800x600",
+    "size_kb": 58.5,
+    "description": "Golden laminated butter croissants on pewter tray"
+  },
+  {
+    "file": "assets/images/bakers-team.webp",
+    "pexels_id": "6205531",
+    "source_url": "https://www.pexels.com/photo/6205531/",
+    "dimensions": "800x600",
+    "size_kb": 21.0,
+    "description": "Baker in ochre apron holding fresh croissant on ceramic plate"
+  },
+  {
+    "file": "assets/images/custom-cake.webp",
+    "pexels_id": "3923555",
+    "source_url": "https://www.pexels.com/photo/3923555/",
+    "dimensions": "800x600",
+    "size_kb": 41.4,
+    "description": "Two-tier artisan celebration cake with blush roses on wooden stand"
+  },
+  {
+    "file": "assets/images/cafe-interior.webp",
+    "pexels_id": "24549022",
+    "source_url": "https://www.pexels.com/photo/24549022/",
+    "dimensions": "800x600",
+    "size_kb": 38.1,
+    "description": "Cozy neighborhood cafe wooden tables and sage green chairs"
+  },
+  {
+    "file": "assets/images/baking-workshop.webp",
+    "pexels_id": "27564591",
+    "source_url": "https://www.pexels.com/photo/27564591/",
+    "dimensions": "800x600",
+    "size_kb": 32.3,
+    "description": "Baker hands pressing flour-dusted dough on stone workbench"
+  },
+  {
+    "file": "assets/images/focaccia-herbs.webp",
+    "pexels_id": "33657315",
+    "source_url": "https://www.pexels.com/photo/33657315/",
+    "dimensions": "800x600",
+    "size_kb": 39.5,
+    "description": "Golden focaccia bread with roasted cherry tomatoes and rosemary"
+  }
+]

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Juniper Mill Bakehouse</title>
+  <meta name="description"
+    content="Visit Juniper Mill Bakehouse at 24 Willowbrook Lane, view opening hours and accessibility notes, or test our accessible demonstration contact form.">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238c3419'/%3E%3Cpath d='M16 25V9M16 14c-3.5-0.4-5.5-2.6-5.5-5.5 3.2 0.2 5.2 2 5.5 5.5zm0 0c3.5-0.4 5.5-2.6 5.5-5.5-3.2 0.2-5.2 2-5.5 5.5zm0 6c-3.5-0.4-5.5-2.6-5.5-5.5 3.2 0.2 5.2 2 5.5 5.5zm0 0c3.5-0.4 5.5-2.6 5.5-5.5-3.2 0.2-5.2 2-5.5 5.5z' stroke='%23fbf7f0' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2.2" fill="#f4e2d8" />
+          <path
+            d="M20 31V10M20 16c-4.5-.5-7-3.4-7-7 4 .3 6.5 2.6 7 7Zm0 0c4.5-.5 7-3.4 7-7-4 .3-6.5 2.6-7 7Zm0 8c-4.5-.5-7-3.4-7-7 4 .3 6.5 2.6 7 7Zm0 0c4.5-.5 7-3.4 7-7-4 .3-6.5 2.6-7 7Z"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Juniper Mill</span>
+          <span class="brand-sub">Bakehouse</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" aria-hidden="true" focusable="false">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Contact</li>
+          </ol>
+        </nav>
+        <span class="eyebrow">Get in Touch</span>
+        <h1 id="page-title">Contact &amp; Visit</h1>
+        <p class="lead">Questions about custom cakes, weekend workshops, or allergens? Send us a note below or drop by
+          our Willowbrook Lane counter.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-form-heading">
+      <div class="container contact-layout">
+        <div class="form-card">
+          <h2 id="contact-form-heading">Send a message</h2>
+
+          <div class="callout sage">
+            <p><strong>Demonstration form only:</strong> Submitting this form validates your entries locally and
+              displays a confirmation message. No data is transmitted or stored.</p>
+          </div>
+
+          <div id="form-summary" class="form-summary" tabindex="-1" hidden></div>
+
+          <form id="contact-form" action="#" method="post" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="full-name">
+                Full name <span class="req-text">(required)</span>
+              </label>
+              <input class="form-control" type="text" id="full-name" name="fullName" autocomplete="name"
+                placeholder="For example: Asha Verma" required aria-required="true" aria-describedby="name-error">
+              <p id="name-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email-address">
+                Email address <span class="req-text">(required)</span>
+              </label>
+              <span class="form-hint" id="email-hint">We only validate this format locally in your browser.</span>
+              <input class="form-control" type="email" id="email-address" name="email" autocomplete="email"
+                placeholder="For example: asha@example.com" required aria-required="true"
+                aria-describedby="email-hint email-error">
+              <p id="email-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="phone-number">
+                Phone number <span class="opt-text">(optional)</span>
+              </label>
+              <input class="form-control" type="tel" id="phone-number" name="phone" autocomplete="tel"
+                placeholder="For example: +91 000-010-2233">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="inquiry-topic">
+                Subject <span class="req-text">(required)</span>
+              </label>
+              <select class="form-control" id="inquiry-topic" name="topic" required aria-required="true"
+                aria-describedby="topic-error">
+                <option value="">Choose a subject</option>
+                <option value="custom-cake">Custom cake or catering inquiry</option>
+                <option value="workshop">Weekend sourdough workshop</option>
+                <option value="allergens">Ingredients and allergen question</option>
+                <option value="accessibility">Accessibility feedback</option>
+                <option value="general">General question</option>
+              </select>
+              <p id="topic-error" class="field-error" hidden></p>
+            </div>
+
+            <fieldset class="form-fieldset">
+              <legend>Preferred reply method <span class="opt-text">(optional)</span></legend>
+              <div class="radio-group">
+                <label class="choice-label" for="reply-email">
+                  <input type="radio" id="reply-email" name="replyMethod" value="email" checked>
+                  <span>Email</span>
+                </label>
+                <label class="choice-label" for="reply-phone">
+                  <input type="radio" id="reply-phone" name="replyMethod" value="phone">
+                  <span>Phone call</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-group">
+              <label class="form-label" for="message-text">
+                Your message <span class="req-text">(required)</span>
+              </label>
+              <span class="form-hint" id="message-hint">Include preferred pickup dates or guest counts if asking about
+                an order (minimum 12 characters).</span>
+              <textarea class="form-control" id="message-text" name="message" rows="5"
+                placeholder="Tell us how we can help..." required aria-required="true"
+                aria-describedby="message-hint message-error"></textarea>
+              <p id="message-error" class="field-error" hidden></p>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Submit demonstration message</button>
+          </form>
+        </div>
+
+        <aside class="info-stack" aria-label="Bakery location and hours">
+          <div class="info-box">
+            <h2>Bakehouse Details</h2>
+            <dl class="contact-dl">
+              <dt>Address</dt>
+              <dd>24 Willowbrook Lane, Cedar Market District, Meadowfield 400099</dd>
+              <dt>Phone</dt>
+              <dd><a href="tel:+919769756759">+91 976-975-6759</a> (fictional)</dd>
+              <dt>Email</dt>
+              <dd><a href="mailto:junipermill@shop.com">junipermill@shop.com</a></dd>
+            </dl>
+          </div>
+
+          <div class="table-wrap">
+            <table class="compact-table">
+              <caption>Opening Hours</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Day</th>
+                  <th scope="col">Open</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Tue – Fri</th>
+                  <td>7:00 AM – 6:30 PM</td>
+                </tr>
+                <tr>
+                  <th scope="row">Saturday</th>
+                  <td>7:30 AM – 5:00 PM</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sunday</th>
+                  <td>8:00 AM – 3:00 PM</td>
+                </tr>
+                <tr>
+                  <th scope="row">Monday</th>
+                  <td>Closed</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="info-box">
+            <h3>Getting Here &amp; Access</h3>
+            <ul>
+              <li>Step-free entrance directly from Willowbrook Lane pavement</li>
+              <li>2 reserved accessible parking bays behind Cedar Market</li>
+              <li>Bus stop 42 (Cedar Market Square) is 120 metres west</li>
+              <li>Assistance animals are warmly welcomed throughout the café</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-surface" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Quick Answers</span>
+          <h2 id="faq-heading">Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Do I need to pre-order sourdough loaves?</summary>
+            <div class="faq-answer">
+              <p>No pre-order is needed for morning walk-ins, though popular loaves like seeded rye and rosemary
+                focaccia often sell out by early afternoon on Saturdays.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can you accommodate nut-free or vegan requests?</summary>
+            <div class="faq-answer">
+              <p>Yes, we bake vegan fruit galettes and olive-oil focaccia daily. However, because flour and tree nuts
+                are handled in the same kitchen, we cannot guarantee a 100% allergen-free environment for severe
+                allergies.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does this form actually send my message?</summary>
+            <div class="faq-answer">
+              <p>No. This website is a front-end accessibility demonstration for InternCircle Project 10. All validation
+                runs locally in your browser and no personal information leaves your device.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
+              <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2.2" />
+              <path
+                d="M20 31V10M20 16c-4.5-.5-7-3.4-7-7 4 .3 6.5 2.6 7 7Zm0 0c4.5-.5 7-3.4 7-7-4 .3-6.5 2.6-7 7Zm0 8c-4.5-.5-7-3.4-7-7 4 .3 6.5 2.6 7 7Zm0 0c4.5-.5 7-3.4 7-7-4 .3-6.5 2.6-7 7Z"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Juniper Mill Bakehouse</span>
+          </div>
+          <p>Fictional neighborhood bakery created as an accessible multi-page web development demonstration (Project
+            10).</p>
+        </div>
+
+        <nav aria-label="Footer">
+          <h2>Pages</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2>Hours</h2>
+          <p>
+            Tue – Fri: 7:00 AM – 6:30 PM<br>
+            Saturday: 7:30 AM – 5:00 PM<br>
+            Sunday: 8:00 AM – 3:00 PM<br>
+            Monday: Closed
+          </p>
+        </div>
+
+        <div>
+          <h2>Visit Us</h2>
+          <address>
+            24 Willowbrook Lane<br>
+            Cedar Market District, Meadowfield 400099<br>
+            Phone: <a class="footer-inline-link" href="tel:+919769756759">+91 976-975-6759</a><br>
+            Email: <a class="footer-inline-link" href="mailto:junipermill@shop.com">junipermill@shop.com</a>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Juniper Mill Bakehouse (Fictional Demo Business).</p>
+        <p><a class="footer-inline-link" href="about.html#accessibility">Accessibility Commitment</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
